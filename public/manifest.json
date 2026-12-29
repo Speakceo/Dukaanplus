@@ -1,0 +1,25 @@
+{
+  "name": "DUKAAN+ — Customer Wallet",
+  "short_name": "DUKAAN+",
+  "description": "One wallet for every business, every reward and every membership.",
+  "start_url": "/#/app/wallet",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#142B46",
+  "theme_color": "#142B46",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

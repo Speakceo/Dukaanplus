@@ -1,0 +1,17 @@
+{
+  "projectId": "73258956",
+  "functions": {
+    "loyalty-webhook": {
+      "hasChanged": false,
+      "hash": "af41b0acb2187d053f18d8ad0f11238c33b84dbd390c706ebb56be8b133d10a2"
+    },
+    "qr-verify": {
+      "hasChanged": false,
+      "hash": "e1d3abb9e7f12313db311b0ae10f8ea6d6e77909a3230b391b865eae76817ac1"
+    },
+    "wallet-pass": {
+      "hasChanged": false,
+      "hash": "8add52f79ca38986c3dc1ea6695f2b97511a39435d9463deef857285f97ee668"
+    }
+  }
+}

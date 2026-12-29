@@ -1,0 +1,8 @@
+[functions.loyalty-webhook]
+verify_jwt = true
+
+[functions.qr-verify]
+verify_jwt = true
+
+[functions.wallet-pass]
+verify_jwt = false
