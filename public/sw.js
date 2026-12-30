@@ -1,4 +1,4 @@
-const CACHE = 'dukaanplus-static-v2';
+const CACHE = 'dukaanplus-static-v3';
 const ASSETS = ['/', '/manifest.json', '/pwa-icon-192.png', '/pwa-icon-512.png', '/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
